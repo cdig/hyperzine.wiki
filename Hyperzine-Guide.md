@@ -3,16 +3,19 @@ This guide will outline the various features of Hyperzine, with particular focus
 ### General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
+* Hyperzine will switch between a light mode GUI and a dark mode GUI based on your OS setting.
 
 ### Setup Assistant
 * The first time you launch Hyperzine, the Setup Assistant window will open and guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
+* The **Local Name** field only allows letters, numbers, and spaces to be entered.
 * To change the configuration again in the future, open Hyperzine > Preferences (⌘,).
 
 ### Browser Window
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
 * When no search query is entered, assets are displayed in alphabetical order by name.
+* If an asset doesn't have a name specified, the asset ID is used in place of the name.
 * Assets that do not have a thumbnail image are displayed with a randomly coloured **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
 * The list of tags shown below each asset is truncated after a few rows.
@@ -20,18 +23,28 @@ This guide will outline the various features of Hyperzine, with particular focus
 
 ### Search
 * The text you enter is fuzzy-matched against only the **name, tags, and files** of each asset. Other metadata, like the asset ID or file size, is not yet searchable.
-* Results are ranked based on the number of times your search query matches the contents of each asset. For example, an asset whose name and 3 tags match your query will rank higher than an asset with only 2 tags that match the query.
+* Results are ranked based on the number of times your search query matches the contents of each asset. For example, an asset whose name and 3 tags match your query will rank higher than an asset with only 2 tags that match the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
 
 ### Asset Window
 * The asset's ID and file size are shown in the **title bar**.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, add new files, or perform common actions.
+* When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
 * The left pane of the asset window lists the files contained by the asset. The right pane is devoted to asset metadata.
+
+#### Asset Files
+* When adding files to an asset, the files are *copied*. The original files are left in place.
+* Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
+* There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 * Videos in the files list will autoplay (muted).
-* In the metadata pane, the asset name is editable. Changes are automatically saved.
+* The **Eye** icon for each file will reveal the source file in the Finder.
+* Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
+
+#### Asset Metadata
+* The asset name is an editable field. Changes are saved immediately as you type.
 * The **Add Tag** field will suggest tags based on the text you enter. Use the Up/Down arrow keys to select a suggestion, and press the Return key to confirm.
 * Press the Esc key to clear and defocus the Add Tag field.
-* **Known Issue**: Occasionally, tags added in quick succession won't "stick", and will need to be re-added. If you experience this issue please report it to Ivan.
-
+* Hover over an existing tag and then click the **X** box to remove the tag.
+* **Known Issue**: Occasionally, tags added or removed in quick succession won't "stick", and will need to be added/removed again. If you experience this issue please report it to Ivan.
 
 ### Advanced
 * You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
