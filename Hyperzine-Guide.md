@@ -1,5 +1,3 @@
-# Hyperzine Guide
-
 This guide will outline the various features of Hyperzine.
 
 ### General
