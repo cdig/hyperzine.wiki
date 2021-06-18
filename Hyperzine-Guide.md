@@ -21,7 +21,7 @@ This guide will outline the various features of Hyperzine, with particular focus
 * The list of tags shown below each asset is truncated after a few rows.
 * You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
 
-### Search
+#### Browser Search
 * The text you enter is fuzzy-matched against only the **name, tags, and files** of each asset. Other metadata, like the asset ID or file size, is not yet searchable.
 * Results are ranked based on the number of times your search query matches the contents of each asset. For example, an asset whose name and 3 tags match your query will rank higher than an asset with only 2 tags that match the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
 
