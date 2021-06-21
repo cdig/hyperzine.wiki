@@ -1,4 +1,4 @@
-This is a work-in-progress overview of Hyperzine's features.
+This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
 ### General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
@@ -43,6 +43,7 @@ This is a work-in-progress overview of Hyperzine's features.
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved immediately as you type.
+* It's recommend to name assets with just letters and numbers, *maybe* parentheses, and no other punctuation. This will avoid certain issues, and make it easier to search for your assets.
 * The **Add Tag** field will suggest tags based on the text you enter. Use the Up/Down arrow keys to select a suggestion, and press the Return key to confirm.
 * Press the Esc key to clear and defocus the Add Tag field.
 * Hover over an existing tag and then click the **X** box to remove the tag.
