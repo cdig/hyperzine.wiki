@@ -1,4 +1,4 @@
-This guide will outline the various features of Hyperzine, with particular focus on details that might not be immediately obvious.
+This is a work-in-progress overview of Hyperzine's features.
 
 ### General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
