@@ -4,6 +4,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
 * Hyperzine will switch between a light mode GUI and a dark mode GUI based on your OS setting.
+* There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 
 ### Setup Assistant
 * The first time you launch Hyperzine, the Setup Assistant window will open and guide you through initial configuration.
@@ -36,7 +37,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 #### Asset Files
 * When adding files to an asset, the files are *copied*. The original files are left in place.
 * Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
-* There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
+* Click on a folder's thumbnail icon to view its contents.
 * Videos in the files list will autoplay (muted).
 * The **Eye** icon for each file will reveal the source file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
