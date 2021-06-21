@@ -50,4 +50,4 @@ This is a work-in-progress overview of Hyperzine's features.
 
 ### Advanced
 * You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
-* You can tag an asset as "Archived" as a special clue to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
+* You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
