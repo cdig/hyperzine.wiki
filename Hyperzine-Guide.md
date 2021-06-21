@@ -16,7 +16,7 @@ This guide will outline the various features of Hyperzine, with particular focus
 * Click an asset's thumbnail image to open the asset.
 * When no search query is entered, assets are displayed in alphabetical order by name.
 * If an asset doesn't have a name specified, the asset ID is used in place of the name.
-* Assets that do not have a thumbnail image are displayed with a randomly coloured **frustrated face**.
+* Assets that do not have a thumbnail image are displayed with a randomized **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
 * The list of tags shown below each asset is truncated after a few rows.
 * You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
@@ -24,6 +24,8 @@ This guide will outline the various features of Hyperzine, with particular focus
 #### Browser Search
 * The text you enter is fuzzy-matched against only the **name, tags, and files** of each asset. Other metadata, like the asset ID or file size, is not yet searchable.
 * Results are ranked based on the number of times your search query matches the contents of each asset. For example, an asset whose name and 3 tags match your query will rank higher than an asset with only 2 tags that match the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
+* You can put a minus sign (-) in from of a word to exclude any assets with a name, tag, or file that fuzzy-matches that word.
+* The search algorithm is complex, but it's designed so that it's flexible enough to give you what you want most of the time, without too many false positives or false negatives. Note that dashes and underscores are usually treated as spaces, and most other punctuation is ignored.
 
 ### Asset Window
 * The asset's ID and file size are shown in the **title bar**.
@@ -48,3 +50,4 @@ This guide will outline the various features of Hyperzine, with particular focus
 
 ### Advanced
 * You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
+* You can tag an asset as "Archived" as a special clue to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
