@@ -3,7 +3,6 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 ### General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
-* Hyperzine will switch between a light mode GUI and a dark mode GUI based on your OS setting.
 * There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 
 ### Setup Assistant
@@ -19,6 +18,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * If an asset doesn't have a name specified, the asset ID is used in place of the name.
 * Assets that do not have a thumbnail image are displayed with a randomized **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
+* The size slider setting is shared across all browser windows, and is saved.
 * The list of tags shown below each asset is truncated after a few rows.
 * You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
 
@@ -41,6 +41,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * Videos in the files list will autoplay (muted).
 * The **Eye** icon for each file will reveal the source file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
+* The thumbnail size slider setting is shared across all asset windows, and is saved.
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved immediately as you type.
@@ -49,7 +50,11 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * Press the Esc key to clear and defocus the Add Tag field.
 * Hover over an existing tag and then click the **X** box to remove the tag.
 * **Known Issue**: Occasionally, tags added or removed in quick succession won't "stick", and will need to be added/removed again. If you experience this issue please report it to Ivan.
-
-### Advanced
-* You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
 * You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
+
+### System
+* Window positions will be saved. For example, if you open and position two Browser windows, then close them, the next two Browser windows you open will assume the same positions as the windows you closed.
+* Hyperzine will switch between a light mode GUI and a dark mode GUI based on your OS setting.
+* You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
+* User preferences are stored in a `Config.json` file deep inside your ~Library folder. To view this file, select File > Show Config File.
+* System state is stored in a `Main State.json` file next to the config file. 
