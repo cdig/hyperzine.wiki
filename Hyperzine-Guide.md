@@ -3,7 +3,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 ### General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
-* New Hyperzine uses the same dropbox format as old Hyperzine, so changes made in one will be visible in the other (for now).
+* New Hyperzine uses the same dropbox format as old Hyperzine, so changes made in one will be visible in the other.
 * There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 * To request new features, please use this doc: [Wouldn't it be great if Hyperzine...](https://docs.google.com/document/d/1U1t5ws2_DjsdBBRG5bPBsRgXeyZvx7GDxpZ8oTvNvPc/edit)
 * To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
