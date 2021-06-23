@@ -14,8 +14,8 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 ### Browser Window
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
+* The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return.
 * When no search query is entered, assets are displayed in alphabetical order by name.
-* If an asset doesn't have a name specified, the asset ID is used in place of the name.
 * Assets that do not have a thumbnail image are displayed with a randomized **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
 * The size slider setting is shared across all browser windows, and is saved.
@@ -30,14 +30,16 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 
 ### Asset Window
 * The asset's ID and file size are shown in the **title bar**.
-* Use the **tool bar** to change the size of thumbnails, search for files inside the asset, add new files, or perform common actions.
+* Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
+* To delete files or the entire asset, you must press and hold on the delete button.
 * When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
 * The left pane of the asset window lists the files contained by the asset. The right pane is devoted to asset metadata.
 
 #### Asset Files
+* File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
 * When adding files to an asset, the files are *copied*. The original files are left in place.
 * Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
-* Click on a folder's thumbnail icon to view its contents.
+* Click on a folder's thumbnail icon to expand its contents.
 * Videos in the files list will autoplay (muted).
 * The **Eye** icon for each file will reveal the source file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
