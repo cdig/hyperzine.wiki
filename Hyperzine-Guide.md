@@ -5,7 +5,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
 * There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 * To request new features, please use this doc: [Wouldn't it be great if Hyperzine...](https://docs.google.com/document/d/1U1t5ws2_DjsdBBRG5bPBsRgXeyZvx7GDxpZ8oTvNvPc/edit)
-* To file bug reports, please [open an issue](https://github.com/cdig/hyperzine/issues)
+* To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
 
 ### Setup Assistant
 * The first time you launch Hyperzine, the Setup Assistant window will open and guide you through initial configuration.
