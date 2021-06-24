@@ -19,10 +19,13 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
 
 #### Browser Search
-* The text you enter is fuzzy-matched against only the **name, tags, and files** of each asset. Other metadata, like the asset ID or file size, is not yet searchable.
-* Results are ranked based on the number of times your search query matches the contents of each asset. For example, an asset whose name and 3 tags match your query will rank higher than an asset with only 2 tags that match the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
-* You can put a minus sign (-) in from of a word to exclude any assets with a name, tag, or file that fuzzy-matches that word.
-* The search algorithm is complex, but it's designed so that it's flexible enough to give you what you want most of the time, without too many false positives or false negatives. Note that dashes and underscores are usually treated as spaces, and most other punctuation is ignored.
+* Each individual word in your search query is fuzzy-matched against the **ID, name, tags, and file names** in each asset. Other metadata is not considered.
+* The order of words in your search query doesn't matter.
+* Every individual word in your search query must be present in an asset, or it won't be included in the search results. No partial matches.
+* You can put a minus sign (-) in front of a word to exclude any assets that fuzzy-match that word.
+* Dashes and underscores are usually treated as spaces (except for words excluded with (-)), and most other punctuation is ignored.
+* The search algorithm is tuned to minimize false negatives (stuff you wanted but didn't get) at the cost of more false positives (stuff you got but didn't want).
+* Results are ranked based on the number of times the individual words of your search query match the contents of each asset. For example, an asset whose name and 3 tags match various words in your query will rank higher than an asset with only 2 tags that match words in the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
 
 ### Asset Window
 * The asset's ID and file size are shown in the **title bar**.
@@ -35,9 +38,10 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
 * When adding files to an asset, the files are *copied*. The original files are left in place.
 * Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
+* Everything here that refers to a *file* is true of folders, too.
 * Click on a folder's thumbnail icon to expand its contents.
 * Videos in the files list will autoplay (muted).
-* The **Eye** icon for each file will reveal the source file in the Finder.
+* The **Eye** icon for each file will reveal the file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
 * The thumbnail size slider setting is shared across all asset windows, and is saved.
 
