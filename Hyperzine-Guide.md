@@ -31,8 +31,9 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * The asset's ID and file size are shown in the **title bar**.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
 * To delete files or the entire asset, you must press and hold on the delete button.
-* When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
 * The left pane of the asset window lists the files contained by the asset. The right pane is devoted to asset metadata.
+* When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
+* **Known Issues:** Searching for files is kinda wonky. It won't show files that are in nested folders. Sometimes the sort order can get screwed up.
 
 #### Asset Files
 * File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
