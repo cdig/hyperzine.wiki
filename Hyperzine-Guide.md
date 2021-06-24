@@ -1,13 +1,5 @@
 This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
-### General
-* Use the menu bar to learn common keyboard shortcuts, access advanced features, and submit bug reports.
-* To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
-* New Hyperzine uses the same dropbox format as old Hyperzine, so changes made in one will be visible in the other.
-* There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
-* To request new features, please use this doc: [Wouldn't it be great if Hyperzine...](https://docs.google.com/document/d/1U1t5ws2_DjsdBBRG5bPBsRgXeyZvx7GDxpZ8oTvNvPc/edit)
-* To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
-
 ### Setup Assistant
 * The first time you launch Hyperzine, the Setup Assistant window will open and guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
@@ -22,6 +14,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * Assets that do not have a manually set thumbnail image will automatically use the first appropriate file. If there are no files appropriate for use as a thumbnail, the asset will be displayed with a randomized **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
 * The size slider setting is shared across all browser windows, and is saved.
+* **Known Issue:** Asset thumbnails can't be scaled larger than their natural size, so when the size slider is moved over to the right, some asset thumbnails will be comically small because that's just how big those thumbnail images happen to be. Blame old Hyperzine.
 * The list of tags shown below each asset is truncated after a few rows.
 * You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
 
@@ -57,9 +50,15 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * **Known Issue**: Occasionally, tags added or removed in quick succession won't "stick", and will need to be added/removed again. If you experience this issue please report it to Ivan.
 * You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
 
-### System
+### General
+* Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
+* To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
 * Window positions will be saved. For example, if you open and position two Browser windows, then close them, the next two Browser windows you open will assume the same positions as the windows you closed.
-* Hyperzine will switch between a light mode GUI and a dark mode GUI based on your OS setting.
+* Hyperzine will switch between a light mode GUI and a dark mode GUI automatically to match your OS.
+* New Hyperzine uses the same dropbox format as old Hyperzine, so changes made in one will be visible in the other.
+* There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 * You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
 * User preferences are stored in a `Config.json` file deep inside your ~Library folder. To view this file, select File > Show Config File.
-* System state is stored in a `Main State.json` file next to the config file. 
+* System state is stored in a `Main State.json` file next to the config file.
+* To request new features, please use this doc: [Wouldn't it be great if Hyperzine...](https://docs.google.com/document/d/1U1t5ws2_DjsdBBRG5bPBsRgXeyZvx7GDxpZ8oTvNvPc/edit)
+* To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
