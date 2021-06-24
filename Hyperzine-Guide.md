@@ -41,7 +41,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * Everything here that refers to a *file* is true of folders, too.
 * Click on a folder's thumbnail icon to expand its contents.
 * Videos in the files list will autoplay (muted).
-* The **Eye** icon for each file will reveal the file in the Finder.
+* The **Up Arrow** button beside each file will reveal that file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
 * The thumbnail size slider setting is shared across all asset windows, and is saved.
 
