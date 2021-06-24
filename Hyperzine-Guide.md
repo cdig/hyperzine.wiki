@@ -1,12 +1,12 @@
 This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
-### Setup Assistant
+## Setup Assistant
 * The first time you launch Hyperzine, the Setup Assistant window will open and guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
 * The **Local Name** field only allows letters, numbers, and spaces to be entered.
 * To change the configuration again in the future, open Hyperzine > Preferences (⌘,).
 
-### Browser Window
+## Browser Window
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
 * The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return.
@@ -27,7 +27,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * The search algorithm is tuned to minimize false negatives (stuff you wanted but didn't get) at the cost of more false positives (stuff you got but didn't want).
 * Results are ranked based on the number of times the individual words of your search query match the contents of each asset. For example, an asset whose name and 3 tags match various words in your query will rank higher than an asset with only 2 tags that match words in the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
 
-### Asset Window
+## Asset Window
 * The asset's ID and file size are shown in the **title bar**.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
 * To delete files or the entire asset, you must press and hold on the delete button.
@@ -55,7 +55,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * **Known Issue**: Occasionally, tags added or removed in quick succession won't "stick", and will need to be added/removed again. If you experience this issue please report it to Ivan.
 * You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
 
-### General
+## General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
 * Window positions will be saved. For example, if you open and position two Browser windows, then close them, the next two Browser windows you open will assume the same positions as the windows you closed.
