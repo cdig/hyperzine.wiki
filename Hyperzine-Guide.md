@@ -19,7 +19,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * Click an asset's thumbnail image to open the asset.
 * The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return.
 * When no search query is entered, assets are displayed in alphabetical order by name.
-* Assets that do not have a thumbnail image are displayed with a randomized **frustrated face**.
+* Assets that do not have a manually set thumbnail image will automatically use the first appropriate file. If there are no files appropriate for use as a thumbnail, the asset will be displayed with a randomized **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
 * The size slider setting is shared across all browser windows, and is saved.
 * The list of tags shown below each asset is truncated after a few rows.
