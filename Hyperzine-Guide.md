@@ -1,7 +1,7 @@
 This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
 ## Setup Assistant
-* The first time you launch Hyperzine, the Setup Assistant window will guide you through initial configuration.
+The first time you launch Hyperzine, the Setup Assistant window will guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
 * The **Local Name** field only allows letters, numbers, and spaces to be entered.
 * To change the configuration again in the future, open Hyperzine > Preferences (⌘,).
