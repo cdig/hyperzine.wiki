@@ -32,7 +32,7 @@ Use the Browser window to rapidly explore our library of assets, and make quick 
 
 ## Asset Window
 The Asset window gives you advanced control over the content and metadata of an individual asset in the library.
-* The asset's ID and file size are shown in the **title bar**.
+* The asset's ID and approximate file size are shown in the **title bar**.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
 * To delete files or the entire asset, you must press and hold on the delete button.
 * The left pane of the asset window lists the files contained by the asset. The right pane is devoted to asset metadata.
