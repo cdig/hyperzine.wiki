@@ -20,6 +20,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
 
 #### Browser Search
+* Press ⌘F to quickly focus the search field.
 * Each individual word in your search query is fuzzy-matched against the **ID, name, tags, and file names** in each asset. Other metadata is not considered.
 * The order of words in your search query doesn't matter.
 * Every individual word in your search query must be present in an asset, or it won't be included in the search results. No partial matches.
@@ -37,6 +38,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * **Known Issues:** Searching for files is kinda wonky. It won't show files that are in nested folders. Sometimes the sort order can get screwed up.
 
 #### Asset Files
+* Press ⌘F to quickly focus the search field.
 * File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
 * When adding files to an asset, the files are *copied*. The original files are left in place.
 * Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
@@ -46,6 +48,7 @@ This is an overview of Hyperzine's features, plus general tips, tricks, and advi
 * The **Up Arrow** button beside each file will reveal that file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
 * The thumbnail size slider setting is shared across all asset windows, and is saved.
+* **Known Issue:** It's not yet possible to pick which file to use as the asset thumbnail.
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved immediately as you type.
