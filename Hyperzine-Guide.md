@@ -1,13 +1,14 @@
 This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
 ## Setup Assistant
-The first time you launch Hyperzine, the Setup Assistant window will guide you through initial configuration.
+The first time you launch Hyperzine, the Setup Assistant will guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
 * The **Local Name** field only allows letters, numbers, and spaces to be entered.
 * To change the configuration again in the future, open Hyperzine > Preferences (⌘,).
 * There's an easter egg if you're somehow able to trick Hyperzine into scanning a folder that doesn't exist :)
 
 ## Browser Window
+Use the Browser window to rapidly explore our library of assets, and make quick changes.
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
 * The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return.
@@ -30,11 +31,13 @@ The first time you launch Hyperzine, the Setup Assistant window will guide you t
 * Results are ranked based on the number of times the individual words of your search query match the contents of each asset. For example, an asset whose name and 3 tags match various words in your query will rank higher than an asset with only 2 tags that match words in the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
 
 ## Asset Window
+The Asset window gives you advanced control over the content and metadata of an individual asset in the library.
 * The asset's ID and file size are shown in the **title bar**.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
 * To delete files or the entire asset, you must press and hold on the delete button.
 * The left pane of the asset window lists the files contained by the asset. The right pane is devoted to asset metadata.
 * When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
+* You can open the same asset in multiple windows if you want to do that for some reason.
 * **Known Issues:** Searching for files is kinda wonky. It won't show files that are in nested folders. Sometimes the sort order can get screwed up.
 
 #### Asset Files
