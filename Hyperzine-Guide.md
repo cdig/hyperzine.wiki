@@ -63,7 +63,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 * Press the Esc key to clear and defocus the Add Tag field.
 * Hover over an existing tag and then click the **X** box to remove the tag.
 * **Known Issue**: Occasionally, tags added or removed in quick succession won't "stick", and will need to be added/removed again. If you experience this issue please report it to Ivan.
-* You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling.
+* You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling, and hide the files so that they can't be used by accident.
 
 ## General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
