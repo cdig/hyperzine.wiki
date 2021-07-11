@@ -12,6 +12,7 @@ Use the Browser window to rapidly explore our library of assets, and make quick 
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
 * The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return.
+* Clicking a tag under an asset adds that tag to the search query.
 * When no search query is entered, assets are displayed in alphabetical order by name.
 * Assets that do not have a manually set thumbnail image will automatically use the first appropriate file. If there are no files appropriate for use as a thumbnail, the asset will be displayed with a randomized **frustrated face**.
 * When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
@@ -74,3 +75,6 @@ The Asset window gives you advanced control over the content and metadata of an 
 * System state is stored in a `Main State.json` file next to the config file.
 * To request new features, please use this doc: [Wouldn't it be great if Hyperzine...](https://docs.google.com/document/d/1U1t5ws2_DjsdBBRG5bPBsRgXeyZvx7GDxpZ8oTvNvPc/edit)
 * To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
+
+## Changelog
+* Clicking a tag under an asset adds that tag to the search query.
