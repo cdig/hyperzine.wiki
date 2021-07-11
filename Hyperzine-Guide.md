@@ -1,5 +1,7 @@
 This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
+To catch up on recent activity, jump down to the [changelog](#changelog).
+
 ## Setup Assistant
 The first time you launch Hyperzine, the Setup Assistant will guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
@@ -77,4 +79,6 @@ The Asset window gives you advanced control over the content and metadata of an 
 * To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
 
 ## Changelog
+Listed in order of newest to oldest:
+
 * Clicking a tag under an asset adds that tag to the search query.
