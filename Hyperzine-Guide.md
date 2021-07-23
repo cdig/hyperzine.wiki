@@ -83,7 +83,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
-0.2.2
+0.3.0
 * You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
 * You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
 
