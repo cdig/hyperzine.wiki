@@ -29,6 +29,8 @@ Use the Browser window to rapidly explore our library of assets, and make quick 
 * The order of words in your search query doesn't matter.
 * Every individual word in your search query must be present in an asset, or it won't be included in the search results. No partial matches.
 * You can put a minus sign (-) in front of a word to exclude any assets that fuzzy-match that word.
+* You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
+* You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
 * Dashes and underscores are usually treated as spaces (except for words excluded with (-)), and most other punctuation is ignored.
 * The search algorithm is tuned to minimize false negatives (stuff you wanted but didn't get) at the cost of more false positives (stuff you got but didn't want).
 * Results are ranked based on the number of times the individual words of your search query match the contents of each asset. For example, an asset whose name and 3 tags match various words in your query will rank higher than an asset with only 2 tags that match words in the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
@@ -79,6 +81,11 @@ The Asset window gives you advanced control over the content and metadata of an 
 * To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
 
 ## Changelog
-Listed in order of newest to oldest:
+Newest to oldest, grouped by version:
 
+0.2.2
+* You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
+* You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
+
+0.2.1
 * Clicking a tag under an asset adds that tag to the search query.
