@@ -13,7 +13,7 @@ The first time you launch Hyperzine, the Setup Assistant will guide you through 
 Use the Browser window to rapidly explore our library of assets, and make quick changes.
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
-* The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return.
+* The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return. Press Esc to revert your changes.
 * Clicking a tag under an asset adds that tag to the search query.
 * When no search query is entered, assets are displayed in alphabetical order by name.
 * Assets that do not have a manually set thumbnail image will automatically use the first appropriate file. If there are no files appropriate for use as a thumbnail, the asset will be displayed with a randomized **frustrated face**.
@@ -84,6 +84,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 Newest to oldest, grouped by version:
 
 0.3.0
+* Press the Esc key while editing an asset's name to revert your changes.
 * You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
 * You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
 
