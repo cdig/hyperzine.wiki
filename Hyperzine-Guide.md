@@ -56,7 +56,10 @@ The Asset window gives you advanced control over the content and metadata of an 
 * The **Up Arrow** button beside each file will reveal that file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
 * The thumbnail size slider setting is shared across all asset windows, and is saved.
-* **Known Issue:** It's not yet possible to pick which file to use as the asset thumbnail.
+* Click the eye icon next to a file to use that file for the asset's thumbnail.
+* The file that is currently being used as the thumbnail will have a colorful eye icon.
+* Thumbnails are a bit sticky — if you delete the file that corresponds with the thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
+
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved immediately as you type.
@@ -83,10 +86,14 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
-0.3.0
-* Press the Esc key while editing an asset's name to revert your changes.
+#### 0.3.0
+* When viewing an asset, click the eye icon next to a file to use that file for the asset's thumbnail.
+* The file that is currently being used as the thumbnail will have a colorful eye icon.
+* Thumbnails are a bit sticky — if you delete the file that corresponds with the thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
+* Press the Esc key while editing a text field (eg: an asset's name, file name, etc) to revert your changes.
 * You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
 * You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
+* The search algorithm is slightly smarter.
 
-0.2.1
+#### 0.2.1
 * Clicking a tag under an asset adds that tag to the search query.
