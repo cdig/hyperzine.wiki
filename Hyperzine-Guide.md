@@ -13,31 +13,28 @@ The first time you launch Hyperzine, the Setup Assistant will guide you through 
 Use the Browser window to rapidly explore our library of assets, and make quick changes.
 * You may open as many browser windows as you wish (⇧⌘N).
 * Click an asset's thumbnail image to open the asset.
+* If the asset doesn't have a thumbnail image, it will be displayed with a randomized **frustrated face**.
 * The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return. Press Esc to revert your changes.
-* Clicking a tag under an asset adds that tag to the search query.
+* Click a tag under an asset to add that tag to the current search query. The list of tags is truncated after a few rows — looks weird, but it's necessary for performance.
 * When no search query is entered, assets are displayed in alphabetical order by name.
-* Assets that do not have a manually set thumbnail image will automatically use the first appropriate file. If there are no files appropriate for use as a thumbnail, the asset will be displayed with a randomized **frustrated face**.
-* When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode.
-* The size slider setting is shared across all browser windows, and is saved.
-* **Known Issue:** Asset thumbnails can't be scaled larger than their natural size, so when the size slider is moved over to the right, some asset thumbnails will be comically small because that's just how big those thumbnail images happen to be. Blame old Hyperzine.
-* The list of tags shown below each asset is truncated after a few rows.
-* You'll notice a lot of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by limiting the number of assets that are pre-rendered.
+* When the **size slider** (top right) is moved all the way to the left, the browser switches to a compact display mode. The size slider setting is shared across all browser windows, and is saved.
+* You'll notice a bit of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by only rendering assets the moment they're needed, and un-rendering them as soon as they leave the screen.
 
 #### Browser Search
 * Press ⌘F to quickly focus the search field.
-* Each individual word in your search query is fuzzy-matched against the **ID, name, tags, and file names** in each asset. Other metadata is not considered.
+* Each individual word in your search query is fuzzy-matched against the **ID, name, tags, and filenames** in each asset. Other metadata is not considered.
 * The order of words in your search query doesn't matter.
 * Every individual word in your search query must be present in an asset, or it won't be included in the search results. No partial matches.
-* You can put a minus sign (-) in front of a word to exclude any assets that fuzzy-match that word.
-* You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
-* You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
+* You can put a minus sign (-) in front of a word to exclude any assets that match that word.
+* You can limit a search term to only match against the, **ID, name tag, filename, or file extension** in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
+* You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that have an "ai" extension.
 * Dashes and underscores are usually treated as spaces (except for words excluded with (-)), and most other punctuation is ignored.
 * The search algorithm is tuned to minimize false negatives (stuff you wanted but didn't get) at the cost of more false positives (stuff you got but didn't want).
-* Results are ranked based on the number of times the individual words of your search query match the contents of each asset. For example, an asset whose name and 3 tags match various words in your query will rank higher than an asset with only 2 tags that match words in the query. When multiple assets have the same result ranking, they are then sorted alphabetically.
+* Results are ranked based on the number of times the individual words of your search query match the contents of each asset. For example, an asset whose name and 3 tags match various words in your query will rank higher than an asset with only 2 tags that match words in the query. When some parts of an asset (like the name or id) *exactly* match your search query (case-insensitive), they'll be ranked higher than other, fuzzier matches. When multiple assets have the same result ranking, they are then sorted alphabetically.
 
 ## Asset Window
 The Asset window gives you advanced control over the content and metadata of an individual asset in the library.
-* The asset's ID and approximate file size are shown in the **title bar**.
+* The asset's ID and approximate size-on-disk are shown in the **title bar**. Note that the size-on-disk also includes metadata and cached thumbnails, not just the files in the asset.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
 * To delete files or the entire asset, you must press and hold on the delete button.
 * The left pane of the asset window lists the files contained by the asset. The right pane is devoted to asset metadata.
@@ -53,47 +50,44 @@ The Asset window gives you advanced control over the content and metadata of an 
 * Everything here that refers to a *file* is true of folders, too.
 * Click on a folder's thumbnail icon to expand its contents.
 * Videos in the files list will autoplay (muted).
-* The **Up Arrow** button beside each file will reveal that file in the Finder.
+* The **up arrow** button beside each file will reveal that file in the Finder.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
 * The thumbnail size slider setting is shared across all asset windows, and is saved.
-* Click the eye icon next to a file to use that file for the asset's thumbnail.
-* The file that is currently being used as the thumbnail will have a colorful eye icon.
+* Click the **eye** button next to a file to use that file for the asset's thumbnail.
+* The file that is currently being used as the thumbnail will have a colorful eye button.
 * Thumbnails are a bit sticky — if you delete the file that corresponds with the thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
 
 
 #### Asset Metadata
-* The asset name is an editable field. Changes are saved immediately as you type.
-* It's recommend to name assets with just letters and numbers, *maybe* parentheses, and no other punctuation. This will avoid certain issues, and make it easier to search for your assets.
-* The **Add Tag** field will suggest tags based on the text you enter. Use the Up/Down arrow keys to select a suggestion, and press the Return key to confirm.
-* Press the Esc key to clear and defocus the Add Tag field.
-* Hover over an existing tag and then click the **X** box to remove the tag.
-* **Known Issue**: Occasionally, tags added or removed in quick succession won't "stick", and will need to be added/removed again. If you experience this issue please report it to Ivan.
+* The asset name is an editable field. Changes are saved when the field loses keyboard focus or when you press return.
+* It's recommend to name assets with just letters, numbers, spaces, *maybe* parentheses, and no other punctuation. This will avoid certain issues, and make it easier to search for your assets. Punctuation like slashes, colons, and periods are disallowed, because they're semantic in the filesystems on Mac and Windows.
+* The **Add Tag** field will suggest tags based on the text you enter. Use the Up/Down arrow keys to select a suggestion, and press the Return key to confirm. Press the Esc key to clear and defocus the Add Tag field.
+* Hover over an existing tag and then click the **X** button to remove the tag.
 * You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling, and hide the files so that they can't be used by accident.
 
 ## General
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
-* Window positions will be saved. For example, if you open and position two Browser windows, then close them, the next two Browser windows you open will assume the same positions as the windows you closed.
+* Window positions will be saved. For example, if you open and position two Asset windows, then close them, the next two Asset windows you open will assume those same two positions. Design your workspace how you like, and Hyperzine will work hard to honour it.
 * Hyperzine will switch between a light mode GUI and a dark mode GUI automatically to match your OS.
-* New Hyperzine uses the same dropbox format as old Hyperzine, so changes made in one will be visible in the other.
+* The new Hyperzine uses a superset of the Dropbox data format from the old, decrepit Hyperzine, so most changes made in one will be visible in the other.
 * There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
-* You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D).
+* Easter egg: The highlight color used for window title/tool bars, focused inputs, and other elements is pulled from LCH colorspace and will cycle whenever certain activities take place within the app.
+* You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D). The title bar of the Debug Log window shows the number of background jobs currently running in the top left, and how long the jobs are taking on average. In the center of the title bar you'll see a count of how many ADSRs are active. These are special background processes that have an effect over a prolonged period of time. They're cool, but you won't get to learn more about them without asking, and then I'm going to talk your ear off, so caveat emptor.
 * User preferences are stored in a `Config.json` file deep inside your ~Library folder. To view this file, select File > Show Config File.
-* System state is stored in a `Main State.json` file next to the config file.
-* To request new features, please use this doc: [Wouldn't it be great if Hyperzine...](https://docs.google.com/document/d/1U1t5ws2_DjsdBBRG5bPBsRgXeyZvx7GDxpZ8oTvNvPc/edit)
-* To file bug reports, please [create an issue](https://github.com/cdig/hyperzine/issues)
+* System state is stored in `Main State.json` and `DB State.json` files next to the config file.
+* To file bug reports or request new features, please [create an issue](https://github.com/cdig/hyperzine/issues).
 
 ## Changelog
 Newest to oldest, grouped by version:
 
 #### 0.3.0
-* When viewing an asset, click the eye icon next to a file to use that file for the asset's thumbnail.
-* The file that is currently being used as the thumbnail will have a colorful eye icon.
+* When viewing an asset, click the **eye** button next to a file to use that file for the asset's thumbnail.
+* The file that is currently being used as the thumbnail will have a colorful eye button.
 * Thumbnails are a bit sticky — if you delete the file that corresponds with the thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
 * Press the Esc key while editing a text field (eg: an asset's name, file name, etc) to revert your changes.
-* You can limit a search term to only match against the name, id, tag, filename, or file extension in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
-* You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that an "ai" extension.
-* The search algorithm is slightly smarter.
+* You can limit a search term to only match against the, **ID, name tag, filename, or file extension** in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
+* You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that have an "ai" extension.
 
 #### 0.2.1
 * Clicking a tag under an asset adds that tag to the search query.
