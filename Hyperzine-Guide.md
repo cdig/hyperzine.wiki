@@ -1,6 +1,8 @@
 This is an overview of Hyperzine's features, plus general tips, tricks, and advice.
 
-To catch up on recent activity, jump down to the [changelog](#changelog).
+To file bug reports or request new features, please [open an issue](https://github.com/cdig/hyperzine/issues).
+
+To catch up on recent changes, jump down to the [changelog](#changelog).
 
 ## Setup Assistant
 The first time you launch Hyperzine, the Setup Assistant will guide you through initial configuration.
@@ -76,7 +78,6 @@ The Asset window gives you advanced control over the content and metadata of an 
 * You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D). The title bar of the Debug Log window shows the number of background jobs currently running in the top left, and how long the jobs are taking on average. In the center of the title bar you'll see a count of how many ADSRs are active. These are special background processes that have an effect over a prolonged period of time. They're cool, but you won't get to learn more about them without asking, and then I'm going to talk your ear off, so caveat emptor.
 * User preferences are stored in a `Config.json` file deep inside your ~Library folder. To view this file, select File > Show Config File.
 * System state is stored in `Main State.json` and `DB State.json` files next to the config file.
-* To file bug reports or request new features, please [create an issue](https://github.com/cdig/hyperzine/issues).
 
 ## Changelog
 Newest to oldest, grouped by version:
