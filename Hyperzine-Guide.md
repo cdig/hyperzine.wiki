@@ -45,20 +45,19 @@ The Asset window gives you advanced control over the content and metadata of an 
 * **Known Issues:** Searching for files is kinda wonky. It won't show files that are in nested folders. Sometimes the sort order can get screwed up.
 
 #### Asset Files
-* Press ⌘F to quickly focus the search field.
-* File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
+* **Adding a new file with the same name as an existing file in an asset will overwrite the existing file.**
 * When adding files to an asset, the files are *copied*. The original files are left in place.
-* Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
+* Press ⌘F to quickly focus the search field.
+* The thumbnail size slider setting is shared across all asset windows, and is saved.
+* File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
 * Everything here that refers to a *file* is true of folders, too.
 * Click on a folder's thumbnail icon to expand its contents.
 * Videos in the files list will autoplay (muted).
-* The **up arrow** button beside each file will reveal that file in the Finder.
-* Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
-* The thumbnail size slider setting is shared across all asset windows, and is saved.
+* The leftmost button beside each file — the one that looks like a file icon — will reveal that file in the Finder.
 * Click the **eye** button next to a file to use that file for the asset's thumbnail.
 * The file that is currently being used as the thumbnail will have a colorful eye button.
 * Thumbnails are a bit sticky — if you delete the file that corresponds with the thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
-
+* Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved when the field loses keyboard focus or when you press return.
@@ -68,6 +67,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 * You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity. This is useful for outdated versions of client projects, for instance. Hyperzine will display assets tagged "Archived" with special styling, and hide the files so that they can't be used by accident.
 
 ## General
+* Hyperzine will automatically update itself when new versions are published.
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
 * Window positions will be saved. For example, if you open and position two Asset windows, then close them, the next two Asset windows you open will assume those same two positions. Design your workspace how you like, and Hyperzine will work hard to honour it.
@@ -82,6 +82,10 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
+#### 0.4.0
+* The Asset Files pane was revised. Thumbnails are sized differently. The leftmost "Show File in Finder" button now has an icon that looks like a file.
+* Hyperzine will automatically update itself when new versions are published.
+
 #### 0.3.0
 * When viewing an asset, click the **eye** button next to a file to use that file for the asset's thumbnail.
 * The file that is currently being used as the thumbnail will have a colorful eye button.
@@ -90,6 +94,3 @@ Newest to oldest, grouped by version:
 * You can limit a search term to only match against the, **ID, name tag, filename, or file extension** in an asset. To search just for assets with a file name that includes the text "backup", search for `file:backup`. To find all assets containing PNGs, search for `ext:png`.
 * You can combine the above two options, somewhat. A search for `electrical ext:-ai` will find all assets related to electrical stuff, but exclude any assets with files that have an "ai" extension.
 * On computers with multiple monitors, newly opened windows should appear on the monitor you would *want* them to appear on, rather than the computer's "primary" monitor.
-
-#### 0.2.1
-* Clicking a tag under an asset adds that tag to the search query.
