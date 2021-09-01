@@ -58,6 +58,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 * The file that is currently being used as the thumbnail will have a colorful eye button.
 * Thumbnails are a bit sticky — if you delete the file that corresponds with the thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
 * Click and drag on a file or folder thumbnail to quickly move a copy of that file out of Hyperzine (eg: by dragging to the Finder, or into Transmit, or other places where file drag-and-drop is supported).
+* Click a file's thumbnail to open a Quick Look preview. Press spacebar or esc to close the preview.
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved when the field loses keyboard focus or when you press return.
@@ -81,6 +82,9 @@ The Asset window gives you advanced control over the content and metadata of an 
 
 ## Changelog
 Newest to oldest, grouped by version:
+
+#### 0.4.1
+* Click a file's thumbnail to open a Quick Look preview. Press spacebar or esc to close the preview.
 
 #### 0.4.0
 * The Asset Files pane was revised. Thumbnails are sized differently. The leftmost "Show File in Finder" button now has an icon that looks like a file.
