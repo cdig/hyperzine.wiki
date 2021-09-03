@@ -87,6 +87,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 * You can view a log of background activity
     * Mac: by selecting Window > Show Debug Log or with the `⇧⌘D` keyboard shortcut.
     * Win: with the `Ctrl+Shift+D` keyboard shortcut.
+
     The title bar of the Debug Log window shows the number of background jobs currently running in the top left, and how long the jobs are taking on average. In the center of the title bar you'll see a count of how many ADSRs are active. These are special background processes that have an effect over a prolonged period of time. They're cool, but you won't get to learn more about them without asking, and then I'm going to talk your ear off, so caveat emptor.
 * User preferences are stored in a `Config.json` file deep inside your ~Library folder. To view this file, select File > Show Config File.
 * System state is stored in `Main State.json` and `DB State.json` files next to the config file.
