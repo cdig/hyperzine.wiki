@@ -94,6 +94,9 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
+#### 0.5.0
+* Windows support (yuck)
+
 #### 0.4.1
 * Click a file's thumbnail to open a Quick Look preview. Press spacebar or esc to close the preview.
 
