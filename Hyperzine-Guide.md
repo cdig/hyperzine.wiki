@@ -8,12 +8,16 @@ To catch up on recent changes, jump down to the [changelog](#changelog).
 The first time you launch Hyperzine, the Setup Assistant will guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
 * The **Local Name** field only allows letters, numbers, and spaces to be entered.
-* To change the configuration again in the future, open Hyperzine > Preferences (⌘,).
+* To change the configuration again in the future,
+    * Mac: open Hyperzine > Preferences or use the `⌘,` shortcut.
+    * Win: click the gear icon at the top right or use the `Ctrl+,` shortcut.
 * There's an easter egg if you're somehow able to trick Hyperzine into scanning a folder that doesn't exist. Good luck :)
 
 ## Browser Window
 Use the Browser window to rapidly explore our library of assets, and make quick changes.
-* You may open as many browser windows as you wish (⇧⌘N).
+* You may open as many browser windows as you wish
+    * Mac: `⇧⌘N`
+    * Win: `Shift+Ctrl+n`
 * Click an asset's thumbnail image to open the asset.
 * If the asset doesn't have a thumbnail image, it will be displayed with a randomized **frustrated face**.
 * The asset name is an editable field. Changes are saved when the name field loses keyboard focus or when you press return. Press Esc to revert your changes.
@@ -23,7 +27,9 @@ Use the Browser window to rapidly explore our library of assets, and make quick 
 * You'll notice a bit of "pop-in" when scrolling or typing quickly, where assets take a split second to appear. This is a deliberate tradeoff made to keep searching, scrolling, and resizing lightning fast by only rendering assets the moment they're needed, and un-rendering them as soon as they leave the screen.
 
 #### Browser Search
-* Press ⌘F to quickly focus the search field.
+* To quickly focus the search field,
+    * Mac: `⌘F`
+    * Win: `Ctrl+F`
 * Each individual word in your search query is fuzzy-matched against the **ID, name, tags, and filenames** in each asset. Other metadata is not considered.
 * The order of words in your search query doesn't matter.
 * Every individual word in your search query must be present in an asset, or it won't be included in the search results. No partial matches.
@@ -47,7 +53,9 @@ The Asset window gives you advanced control over the content and metadata of an 
 #### Asset Files
 * **Adding a new file with the same name as an existing file in an asset will overwrite the existing file.**
 * When adding files to an asset, the files are *copied*. The original files are left in place.
-* Press ⌘F to quickly focus the search field.
+* To quickly focus the search field,
+    * Mac: `⌘F`
+    * Win: `Ctrl+F`
 * The thumbnail size slider setting is shared across all asset windows, and is saved.
 * File names are editable fields. Changes are saved when the field loses keyboard focus or when you press return.
 * Everything here that refers to a *file* is true of folders, too.
@@ -76,7 +84,10 @@ The Asset window gives you advanced control over the content and metadata of an 
 * The new Hyperzine uses a superset of the Dropbox data format from the old, decrepit Hyperzine, so most changes made in one will be visible in the other.
 * There's not currently any way to undo changes, so if something goes wrong you'll need to use Dropbox to restore the correct state.
 * Easter egg: The highlight color used for window title/tool bars, focused inputs, and other elements is pulled from LCH colorspace and will cycle whenever certain activities take place within the app.
-* You can view a log of background activity by selecting Window > Show Debug Log (⇧⌘D). The title bar of the Debug Log window shows the number of background jobs currently running in the top left, and how long the jobs are taking on average. In the center of the title bar you'll see a count of how many ADSRs are active. These are special background processes that have an effect over a prolonged period of time. They're cool, but you won't get to learn more about them without asking, and then I'm going to talk your ear off, so caveat emptor.
+* You can view a log of background activity
+    * Mac: by selecting Window > Show Debug Log or with the `⇧⌘D` keyboard shortcut.
+    * Win: with the `Ctrl+Shift+D` keyboard shortcut.
+    The title bar of the Debug Log window shows the number of background jobs currently running in the top left, and how long the jobs are taking on average. In the center of the title bar you'll see a count of how many ADSRs are active. These are special background processes that have an effect over a prolonged period of time. They're cool, but you won't get to learn more about them without asking, and then I'm going to talk your ear off, so caveat emptor.
 * User preferences are stored in a `Config.json` file deep inside your ~Library folder. To view this file, select File > Show Config File.
 * System state is stored in `Main State.json` and `DB State.json` files next to the config file.
 
