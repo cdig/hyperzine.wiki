@@ -77,6 +77,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 
 ## General
 * Hyperzine will automatically update itself when new versions are published.
+    * Win: When an auto update happens, shortcuts might automatically be created on the desktop and/or start menu. We have no control over this.
 * Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
 * To reposition windows, click and drag in the empty space near the top of the window (in the **title bar** area).
 * Window positions will be saved. For example, if you open and position two Asset windows, then close them, the next two Asset windows you open will assume those same two positions. Design your workspace how you like, and Hyperzine will work hard to honour it.
