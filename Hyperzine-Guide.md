@@ -96,7 +96,10 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
-#### 0.5.0
+#### 0.4.3 - 0.4.6
+* GUI improvements and bug fixes focused mostly on Windows and general cross-platform parity.
+
+#### 0.4.2
 * Windows support (yuck)
 
 #### 0.4.1
