@@ -96,6 +96,9 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
+#### Upcoming
+* You can now click the autocomplete suggestions below the Add Tag field.
+
 #### 0.4.3 - 0.4.6
 * GUI improvements and bug fixes focused mostly on Windows and general cross-platform parity.
 
