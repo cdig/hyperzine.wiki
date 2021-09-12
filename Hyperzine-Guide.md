@@ -63,6 +63,7 @@ The Asset window gives you advanced control over the content and metadata of an 
     * The left pane of the asset window lists the files contained by the asset.
     * The right pane is devoted to asset metadata.
     * You can drag the separator between the panes to resize them. Drag all the way to the left or right edge to completely hide a pane.
+    * Double click the pane separator to reset it to the center.
 * When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
 * **Known Issues**
     * Searching for files is kinda wonky.
@@ -124,6 +125,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 Newest to oldest, grouped by version:
 
 #### Upcoming
+* Double click the pane separator to reset it to the center.
 
 #### 0.4.7
 * In the Asset window, you can now drag the separator between the panes to resize them. Drag all the way to the left or right edge to completely hide a pane.
