@@ -8,6 +8,7 @@ To catch up on recent changes, jump down to the [changelog](#changelog).
 The first time you launch Hyperzine, the Setup Assistant will guide you through initial configuration.
 * You can press the Return key to proceed to the next step, or Esc to return to the previous step.
 * The **Local Name** field only allows letters, numbers, and spaces to be entered.
+* To integrate with LunchBox Sessions, you'll need an API Key. Ask Ivan or Owen for help with this.
 * To change the configuration again in the future,
     * Mac: open Hyperzine > Preferences or use the `⌘,` shortcut.
     * Win: use the `Ctrl+,` shortcut.
@@ -37,7 +38,7 @@ Use the Browser window to explore our library of assets, make quick changes, and
     * Win: `Ctrl+F`
 * Each individual word in your search query is fuzzy-matched against the **ID, name, tags, and filenames** in each asset. Other metadata is not considered.
 * The order of words in your search query doesn't matter.
-* Every individual word in your search query must be present in an asset, or it won't be included in the search results. No partial matches.
+* No partial matches — every individual word in your search query must be present in an asset, or that asset won't be included in the search results.
 * You can put a minus sign (-) in front of a word to exclude any assets that match that word.
 * You can use a special *colon syntax* to search specifically for an **ID, name, tag, filename, or file extension** in an asset. Examples:
     * To find assets with files named "backup", search for `file:backup`.
@@ -54,7 +55,7 @@ Use the Browser window to explore our library of assets, make quick changes, and
     * When multiple assets have the same result ranking, they are then sorted alphabetically.
 
 ## Asset Window
-The Asset window gives you advanced control over the content and metadata of an individual asset in the library.
+The Asset window allows you to edit the content and metadata of an individual asset in the library.
 * The asset's ID and approximate size-on-disk are shown in the **title bar**.
     * Note that the size-on-disk also includes metadata and cached thumbnails, not just the files in the asset.
 * Use the **tool bar** to change the size of thumbnails, search for files inside the asset, or perform common actions.
@@ -67,7 +68,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 * When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
 * **Known Issues**
     * Searching for files is kinda wonky.
-    * You can open the same asset in multiple windows if you want to do that for some reason. This is not especially useful and will probably go away soon.
+    * You can open the same asset in multiple windows if you want to do that for some reason.
 
 #### Asset Files
 * Pretty much everything here that refers to a *file* is true of folders, too.
@@ -87,6 +88,8 @@ The Asset window gives you advanced control over the content and metadata of an 
     * Asset thumbnails are a bit sticky — if you delete the file that was used for the asset's thumbnail, the thumbnail will be unaffected. Just pick a different image to use.
 * **Known Issues**
     * Adding a new file with the same name as an existing file in an asset will overwrite the existing file.
+    * Hyperzine will not display files whose names contain the following characters: `< > : ? " * | / \`
+      * These are the characters that are disallowed by Windows or Mac, so you shouldn't use them in filenames.
 
 #### Asset Metadata
 * The asset name is an editable field. Changes are saved when the field loses keyboard focus or when you press return.
@@ -101,6 +104,7 @@ The Asset window gives you advanced control over the content and metadata of an 
 * You can apply the "Archived" tag to an asset as a signal to other Hyperzine users that the asset is no longer meant to be used, but is being saved for posterity.
     * This is useful for outdated versions of client projects, for instance.
     * Hyperzine will display assets tagged "Archived" with special styling, and hide the files so that they can't be used by accident.
+* You can add notes to an asset.
 
 ## General
 * Hyperzine will automatically update itself when new versions are published.
@@ -124,8 +128,12 @@ The Asset window gives you advanced control over the content and metadata of an 
 ## Changelog
 Newest to oldest, grouped by version:
 
-#### Upcoming
+#### 0.5.0
+* You can add notes to an asset. These notes are synced using LunchBox Sessions.
+* To integrate with LunchBox Sessions, you can now set up an API Token using the Setup Assistant.
+* The tag suggestion list is more helpful, and tags can now include descriptions.
 * Double click the pane separator to reset it to the center.
+* Some files weren't being displayed because their names contained a `,` character. This is fixed.
 
 #### 0.4.7
 * In the Asset window, you can now drag the separator between the panes to resize them. Drag all the way to the left or right edge to completely hide a pane.
