@@ -54,10 +54,9 @@ The Asset window allows you to edit the content and metadata of an individual as
 * Hyperzine will not display files whose names contain the following characters: `< > : ? " * | / \`
     * These are the characters that are disallowed by Windows or Mac, so you shouldn't use them in filenames.
 
-## General
-* Use the menu bar to learn common keyboard shortcuts, access advanced features, and quickly submit bug reports.
+<br>
 
-## Changelog
+# Changelog
 Newest to oldest, grouped by version:
 
 #### 0.5.1
