@@ -47,6 +47,8 @@ The Asset window allows you to edit the content and metadata of an individual as
     * You can drag the separator between the panes to resize them. Drag all the way to the left or right edge to completely hide a pane.
     * Double click the pane separator to reset it to the center.
 * When searching files, the text you enter is directly matched against the file name. There's no advanced fuzzy-searching like in the Browser window (yet).
+* Tags are generated automatically when Hyperzine loads from the tags that are associated with assets. To delete a tag, just remove all instances of it being used. (you may need to close and reopen Hyperzine before the deleted tags are cleared.)
+* Add descriptions to tags by editing Tag Descriptions.json, found in Dropbox/System/Hyperzine/System
 
 #### Known Issues
 * Searching for files is kinda wonky.
